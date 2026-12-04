@@ -78,6 +78,7 @@ const Register = () => {
 
 
       <aside id="reg_a2">
+        <label htmlFor="show_reg" className="back_btn">Back</label>
         <div className='cre_act'>
           <h1>Create Account</h1>
           <p>& Atti With Your Friends</p>
